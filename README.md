@@ -1,4 +1,4 @@
-# Modeling On-Chip Quantum Squeezed State Generation
+# Simulation of the DBR Grating Cavity with a possible application in On-Chip Squeezed State Generation for Photonic Quantum Computing
 
 **University of New Mexico — Department of Electrical and Computer Engineering**  
 **Center for High Technology Materials (CHTM), Albuquerque, NM**
